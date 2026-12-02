@@ -160,28 +160,7 @@ async function makeStory(){
 }
 
 
-const prompt=`YouTube AI Agent - Story Request
 
-विषय: ${topic}
-लंबाई: ${duration}
-शैली: ${style}
-भाषा: ${language}
-
-AI के लिए निर्देश:
-
-1. शुरुआत में दमदार Hook लिखो।
-2. पूरी कहानी लिखो।
-3. हर सीन का अलग वीडियो प्रॉम्प्ट दो।
-4. हर किरदार का अपना संवाद हो।
-5. हिंदी Voice Over तैयार करो।
-6. वीडियो के लिए Title और Hashtags दो।
-7. अंत में Like और Subscribe संदेश दो।
-
-स्थिति: AI API अभी कनेक्ट नहीं है।
-यह केवल Story Request Template है।`;
-
-document.getElementById('output').textContent=prompt;
-}
 
 function copyResult(){
 const text=document.getElementById('output').textContent;
